@@ -114,7 +114,7 @@ Preview dirender di frontend dari template + data; tidak ada endpoint preview.
 ## Dashboard dan laporan (SA, TU; GU hanya progres rapor rombelnya)
 | Method | Path | Fungsi | Fase |
 |---|---|---|---|
-| GET | `/dashboard` | Ringkasan per unit (belum dibangun, tugas A-19) | D |
+| GET | `/dashboard` | Ringkasan sesuai izin: `overview` (reports.view; siswa/rombel/staf/aset per unit, progres rapor, keuangan bulan ini, tunggakan, pembayaran hari ini) dan `homerooms` (wali kelas; progres rapor rombel) | D |
 | GET | `/reports/students`, `/reports/staff`, `/reports/assets` | Data laporan siswa, staf, aset (belum dibangun) | P |
 | GET | `/reports/finance/summary?date_from=&date_to=&unit=` | Ringkasan per unit: pembayaran siswa, kas masuk lain, pengeluaran, saldo (periode maks 366 hari) | D |
 | GET | `/reports/finance/arrears?unit=&academic_year_id=&as_of=&include_not_due=` | Tunggakan per siswa (tagihan terbuka yang jatuh tempo sebelum `as_of`; tanpa jatuh tempo dihitung) dengan subtotal per unit | D |

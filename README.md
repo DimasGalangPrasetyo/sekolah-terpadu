@@ -75,7 +75,8 @@ push dan pull request.
 ## Dokumentasi
 
 Mulai dari [`docs/README.md`](docs/README.md): kebutuhan produk, arsitektur, daftar endpoint, keputusan teknis,
-dan asumsi yang menunggu review sekolah.
+asumsi yang menunggu review sekolah, [panduan pengguna](docs/guides/PANDUAN_PENGGUNA.md), dan
+[runbook cadangan](docs/guides/BACKUP_PEMULIHAN.md).
 
 ## Proses pengembangan
 

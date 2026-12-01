@@ -29,6 +29,8 @@ Indeks dokumen proyek. Untuk gambaran umum dan cara menjalankan, lihat [README u
 |---|---|
 | [UI_GUIDE](guides/UI_GUIDE.md) | Pedoman antarmuka dan responsivitas |
 | [MODULE_GUIDE](guides/MODULE_GUIDE.md) | Cara menambah modul baru di backend dan frontend |
+| [PANDUAN_PENGGUNA](guides/PANDUAN_PENGGUNA.md) | Panduan untuk petugas sekolah: peran, alur harian, koreksi, dan masalah umum |
+| [BACKUP_PEMULIHAN](guides/BACKUP_PEMULIHAN.md) | Runbook cadangan, uji pulih bulanan, dan pemulihan saat bencana |
 
 ## Proses (`process/`)
 
@@ -36,6 +38,7 @@ Indeks dokumen proyek. Untuk gambaran umum dan cara menjalankan, lihat [README u
 |---|---|
 | [WORKFLOW](process/WORKFLOW.md) | Urutan, gerbang, dan ritme kerja |
 | [PROGRESS](process/PROGRESS.md) | Status tugas dan log keputusan |
+| [AUDIT_HAK_AKSES](process/AUDIT_HAK_AKSES.md) | Audit hak akses: pemeriksaan otomatis, audit dependensi, dan penelusuran manual |
 | [agent-cards/](process/agent-cards/) | Kartu tugas yang diserahkan ke agen |
 | [templates/](process/templates/) | Templat kartu tugas dan laporan |
 
