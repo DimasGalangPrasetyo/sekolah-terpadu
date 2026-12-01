@@ -23,7 +23,6 @@ const planned: Record<string, string[]> = {
   finance: ['Jenis biaya dan tarif per tingkat', 'Tagihan SPP dan pembayaran', 'Kwitansi dan kas', 'Laporan keuangan per unit'],
   inventory: ['Daftar aset dan lokasi', 'Kondisi dan perpindahan aset'],
   templates: ['Susunan rapor SD dan SMP', 'Ukuran kertas, margin, dan offset cetak'],
-  reports: ['Laporan siswa, staf, keuangan, dan aset', 'Siap cetak dengan kop sekolah'],
 }
 
 const implemented = new Set(MODULES.map((m) => m.key))

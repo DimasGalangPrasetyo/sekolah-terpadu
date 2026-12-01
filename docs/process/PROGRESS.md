@@ -26,6 +26,7 @@ Diperbarui setelah setiap tugas selesai. Pelaksana: U = kamu, C = Claude (chat),
 | K-5 backend | Selesai | 2026-11 | PM | Laporan keuangan: ringkasan per unit, tunggakan, buku kas gabungan, laporan kasir harian |
 | K-5 frontend | Selesai | 2026-11-23 | Antigravity | Tab Laporan keuangan |
 | A-19 backend | Selesai | 2026-11 | PM | Dashboard: ringkasan per unit, keuangan bulan ini, progres rapor, progres rombel wali kelas (`GET /dashboard`) |
+| A-19 frontend | Selesai | 2026-12-01 | Antigravity | Beranda berisi ringkasan |
 | B-05 | Berjalan | 2026-11 | PM | Audit hak akses otomatis untuk seluruh rute v1 dan audit dependensi frontend; penelusuran manual per peran menunggu dilakukan |
 | B-06 | Selesai | 2026-11 | PM | Panduan pengguna, runbook cadangan dan pemulihan, skrip cadangan (diuji dengan tiruan; belum diuji di MySQL asli) |
 

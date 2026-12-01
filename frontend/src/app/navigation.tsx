@@ -1,6 +1,5 @@
 import {
   AuditOutlined,
-  BarChartOutlined,
   DatabaseOutlined,
   FileTextOutlined,
   HomeOutlined,
@@ -27,7 +26,6 @@ const BASE_NAV: NavItem[] = [
   { key: 'inventory', path: '/inventaris', label: 'Inventaris', description: 'Aset dan perlengkapan sekolah', icon: <InboxOutlined />, permission: ['inventory.view'], group: 'main' },
   { key: 'reportcards', path: '/rapor', label: 'Rapor', description: 'Isi dan cetak rapor siswa SD dan SMP', icon: <FileTextOutlined />, permission: ['reportcards.fill', 'reportcards.manage'], group: 'main' },
   { key: 'templates', path: '/template-rapor', label: 'Template Rapor', description: 'Susunan, ukuran kertas, dan kalibrasi cetak', icon: <LayoutOutlined />, permission: ['templates.manage'], group: 'main' },
-  { key: 'reports', path: '/laporan', label: 'Laporan', description: 'Laporan siswa, staf, keuangan, dan aset untuk dicetak', icon: <BarChartOutlined />, permission: ['reports.view'], group: 'main' },
   { key: 'users', path: '/akun', label: 'Akun dan Peran', description: 'Kelola akun pengguna', icon: <UserSwitchOutlined />, permission: ['users.manage'], group: 'settings' },
   { key: 'audit', path: '/audit', label: 'Audit Log', description: 'Jejak aktivitas penting', icon: <AuditOutlined />, permission: ['audit.view'], group: 'settings' },
 ]
