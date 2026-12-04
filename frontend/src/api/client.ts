@@ -4,23 +4,19 @@ import { clearClientSession } from '../app/session'
 import { meKey } from '../features/auth/meKey'
 import type { ApiErrorBody } from '../types/api'
 
-const rawApiUrl = (import.meta.env.VITE_API_URL ?? '').trim().replace(/\/+$/, '')
-const apiBaseUrl = rawApiUrl ? `${rawApiUrl}/api/v1` : '/api/v1'
-const csrfCookieUrl = rawApiUrl ? `${rawApiUrl}/sanctum/csrf-cookie` : '/sanctum/csrf-cookie'
-
 /**
  * Klien HTTP. Sesi memakai cookie (bukan token di localStorage).
- * Dev: /api dan /sanctum diteruskan Vite ke Laravel; produksi: pakai VITE_API_URL atau proxy satu domain.
+ * Dev: /api dan /sanctum diteruskan Vite ke Laravel; produksi: diteruskan lewat vercel.json atau proxy satu domain.
  */
 export const http = axios.create({
-  baseURL: apiBaseUrl,
+  baseURL: '/api/v1',
   withCredentials: true,
   withXSRFToken: true,
   headers: { Accept: 'application/json' },
 })
 
 export function ensureCsrfCookie() {
-  return axios.get(csrfCookieUrl, { withCredentials: true })
+  return axios.get('/sanctum/csrf-cookie', { withCredentials: true })
 }
 
 type RetriableConfig = InternalAxiosRequestConfig & { _csrfRetried?: boolean }
